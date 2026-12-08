@@ -1,0 +1,20 @@
+{
+  "name": "nyt_leaderboard_scraper",
+  "package": "nyt-leaderboard-scraper",
+  "version": "1.0.0",
+  "title": "مكتبة nyt_leaderboard_scraper — مكتبة nyt_leaderboard_scraper للغة APL للغة APL",
+  "description": "مكتبة nyt_leaderboard_scraper للغة APL. كلمات عربية للغة APL تلف حزمة nyt_leaderboard_scraper.",
+  "entry": "nyt_leaderboard_scraper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nyt-leaderboard-scraper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nyt_leaderboard_scraper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nyt_leaderboard_scraper"
+}
