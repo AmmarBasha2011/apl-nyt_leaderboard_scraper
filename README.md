@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nyt_leaderboard_scraper للغة APL
 
 مكتبة nyt_leaderboard_scraper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nyt_leaderboard_scraper`.
